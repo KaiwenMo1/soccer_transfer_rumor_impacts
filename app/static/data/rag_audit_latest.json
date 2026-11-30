@@ -1,12 +1,12 @@
 {
   "available": true,
-  "generated_at": "2026-11-29T15:30:22.476527+00:00",
-  "agent_run_id": "autopilot-20261129T153007Z-explain-alex-oxlade-chamberlain-at-celtic-plc",
+  "generated_at": "2026-11-30T19:05:59.997891+00:00",
+  "agent_run_id": "autopilot-20261130T190548Z-explain-alex-oxlade-chamberlain-at-celtic-plc",
   "agent_goal": "Explain Alex Oxlade-Chamberlain at Celtic plc",
   "answer": "Alex Oxlade-Chamberlain maps to Celtic plc as buyer. The signal is positive with model label neutral and confidence 80.8%.",
-  "overall_score": 0.747,
+  "overall_score": 0.7135,
   "overall_status": "usable",
-  "summary": "RAG trust audit is usable (75%).",
+  "summary": "RAG trust audit is usable (71%).",
   "dimensions": [
     {
       "name": "Answer Support",
@@ -26,31 +26,30 @@
     },
     {
       "name": "Citation Strength",
-      "score": 0.6374,
+      "score": 0.6264,
       "status": "usable",
       "evidence": {
         "citation_count": 6,
-        "avg_normalized_score": 0.6374,
+        "avg_normalized_score": 0.6264,
         "doc_type_mix": {
           "signal": 3,
           "transfer": 1,
-          "article": 1,
-          "club_dossier": 1
+          "club_dossier": 1,
+          "stock_path": 1
         }
       },
       "warnings": []
     },
     {
       "name": "Source Diversity",
-      "score": 0.9,
-      "status": "strong",
+      "score": 0.675,
+      "status": "usable",
       "evidence": {
-        "unique_sources": 4,
+        "unique_sources": 3,
         "top_sources": {
-          "app/static/data/dashboard_data.json": 2,
+          "app/static/data/dashboard_data.json": 3,
           "Celtic FC News": 2,
-          "BBC Sport Football RSS": 1,
-          "Google News Global EN": 1
+          "BBC Sport Football RSS": 1
         }
       },
       "warnings": []
@@ -78,8 +77,8 @@
       "status": "needs_refresh",
       "evidence": {
         "dated_citations": 5,
-        "latest_citation_date": "2026-11-16",
-        "avg_citation_age_days": 169.6
+        "latest_citation_date": "2026-06-02",
+        "avg_citation_age_days": 206.6
       },
       "warnings": [
         "Citations are old for a live market read."
@@ -95,7 +94,7 @@
           "Evidence citations use local hybrid retrieval; read them as grounded context, not proof of causality."
         ],
         "what_would_change_mind": [
-          "Fresh stock and match-result context would reduce market-context uncertainty.",
+          "More primary article evidence would improve the answer.",
           "Newer high-credibility reports or official club disclosures can overturn the current read."
         ]
       },
