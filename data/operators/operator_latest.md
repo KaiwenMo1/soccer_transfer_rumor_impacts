@@ -1,6 +1,6 @@
 # Transfer-Stock Research Operator
 
-Generated: 2026-12-03T07:08:38.504760+00:00
+Generated: 2026-12-04T14:46:44.929120+00:00
 
 **Purpose:** Turn noisy football transfer coverage into a daily, evidence-backed intelligence brief for publicly listed clubs.
 
