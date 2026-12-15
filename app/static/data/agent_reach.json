@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "generated_at": "2026-12-13T21:27:14.937174+00:00",
+  "generated_at": "2026-12-15T01:31:21.198766+00:00",
   "name": "Transfer Stock Analyst Agent Reachability",
   "status": "ready",
   "readiness_score": 0.95,
@@ -191,7 +191,7 @@
       "required": false,
       "status": "pass",
       "exists": true,
-      "size_bytes": 3694286,
+      "size_bytes": 3700901,
       "message": "available"
     },
     {
