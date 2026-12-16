@@ -1,10 +1,10 @@
 {
   "available": true,
-  "generated_at": "2026-12-16T02:16:59.489745+00:00",
-  "agent_run_id": "autopilot-20261216T021642Z-explain-alex-oxlade-chamberlain-at-celtic-plc",
+  "generated_at": "2026-12-16T17:10:11.038398+00:00",
+  "agent_run_id": "autopilot-20261216T170959Z-explain-alex-oxlade-chamberlain-at-celtic-plc",
   "agent_goal": "Explain Alex Oxlade-Chamberlain at Celtic plc",
   "answer": "Alex Oxlade-Chamberlain maps to Celtic plc as buyer. The signal is positive with model label neutral and confidence 80.8%.",
-  "overall_score": 0.7449,
+  "overall_score": 0.7448,
   "overall_status": "usable",
   "summary": "RAG trust audit is usable (74%).",
   "dimensions": [
@@ -26,11 +26,11 @@
     },
     {
       "name": "Citation Strength",
-      "score": 0.6257,
+      "score": 0.625,
       "status": "usable",
       "evidence": {
         "citation_count": 6,
-        "avg_normalized_score": 0.6257,
+        "avg_normalized_score": 0.625,
         "doc_type_mix": {
           "signal": 4,
           "transfer": 1,
