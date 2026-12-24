@@ -1,6 +1,6 @@
 # Data Quality Audit
 
-Generated: `2026-12-23T13:41:53.944291+00:00`
+Generated: `2026-12-24T13:47:06.304725+00:00`
 Payload: `app/static/data/dashboard_data.json`
 
 Overall: **watch** (51%)
@@ -18,8 +18,8 @@ Overall: **watch** (51%)
 
 ## Warnings
 
-- Latest signal is 204 days old; refresh live news before presenting this as current.
-- Dashboard payload was generated 204 days ago.
+- Latest signal is 205 days old; refresh live news before presenting this as current.
+- Dashboard payload was generated 205 days ago.
 - 8 live clusters have only one article/source; consensus is thin.
 - 10 live clusters are missing journalist attribution.
 - 10 club stock paths are older than 14 days.
